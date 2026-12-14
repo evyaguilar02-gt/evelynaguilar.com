@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>UGC Portfolio · Evelyn Aguilar · UGC Creator Guatemala</title>
-<meta name="description" content="Portfolio UGC de Evelyn Aguilar — creadora especializada en moda, belleza, cuidado del cabello, hospedaje, automotriz y eventos de marca. Contenido que convierte.">
+<meta name="description" content="Portfolio UGC de Evelyn Aguilar — creadora especializada en moda, belleza, cuidado del cabello, hospedaje, automotriz, finanzas y eventos de marca. Contenido que convierte.">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-9D3F3ZL8FQ"></script>
 <script>
@@ -98,9 +98,9 @@
   @keyframes fadeUp{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
 
   /* iPhone mockup */
-  .phone{width:100%;max-width:206px;}
+  .phone{width:100%;max-width:224px;}
   .phone-shell{position:relative;background:#1a1a1a;border-radius:34px;padding:9px;box-shadow:0 22px 50px rgba(44,32,32,0.22),inset 0 0 0 2px #2a2a2a;}
-  .phone-notch{width:74px;height:19px;background:#1a1a1a;border-radius:0 0 11px 11px;position:absolute;top:9px;left:50%;transform:translateX(-50%);z-index:6;}
+  .phone-notch{width:74px;height:19px;background:#1a1a1a;border-radius:0 0 11px 11px;position:absolute;top:9px;left:50%;transform:translateX(-50%);z-index:6;pointer-events:none;}
   .phone-screen{border-radius:25px;overflow:hidden;background:#000;aspect-ratio:9/16;position:relative;}
   .phone-screen iframe{width:100%;height:100%;border:none;display:block;}
   .phone-home{width:72px;height:3px;background:#333;border-radius:3px;margin:7px auto 0;}
@@ -109,6 +109,9 @@
   .video-facade{position:relative;width:100%;height:100%;cursor:pointer;display:block;}
   .video-facade .video-thumb{width:100%;height:100%;object-fit:cover;display:block;}
   .video-facade::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.05),rgba(0,0,0,0.35));transition:background 0.3s;}
+  .video-facade::after{pointer-events:none;}
+  .video-facade.is-playing::after{display:none;}
+  .video-facade.is-playing{cursor:default;}
   .video-facade:hover::after{background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,0.15));}
   .play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:rgba(212,168,83,0.92);display:flex;align-items:center;justify-content:center;z-index:3;transition:transform 0.3s,background 0.3s;box-shadow:0 6px 18px rgba(0,0,0,0.3);}
   .video-facade:hover .play-btn{transform:translate(-50%,-50%) scale(1.08);background:var(--gold);}
@@ -185,6 +188,9 @@
     .phone{max-width:224px;}
     .niche-bar{gap:8px;}
     .niche-pill{padding:10px 16px;font-size:10.5px;}
+    .niche-head{flex-wrap:wrap;gap:8px;}
+    .niche-head h3{white-space:normal;min-width:0;}
+    .niche-head-line{min-width:0;}
   }
 
   @media (prefers-reduced-motion: reduce){
@@ -222,7 +228,7 @@
 
 <!-- ============ HERO ============ -->
 <div class="hero">
-  <p class="eyebrow">UGC Creator · Moda · Belleza · Cabello · Hospedaje · Automotriz · Eventos</p>
+  <p class="eyebrow">UGC Creator · Moda · Belleza · Cabello · Hospedaje · Automotriz · Finanzas · Eventos</p>
   <h1>Portfolio <em>Creativo</em></h1>
   <p class="hero-intro">Soy Evelyn Aguilar, creadora UGC con experiencia trabajando con marcas que buscan contenido que convierte. Entiendo lo que una agencia o marca necesita antes de grabar: tono, audiencia, objetivo y resultado. Creo piezas estratégicas — con hook, narrativa y CTA — que se integran naturalmente al feed y activan la intención de compra.</p>
   <div class="hero-tags">
@@ -231,6 +237,7 @@
     <span class="hero-tag">💆 Cuidado del cabello</span>
     <span class="hero-tag">🏨 Hospedaje</span>
     <span class="hero-tag">🚗 Automotriz</span>
+    <span class="hero-tag">💳 Finanzas &amp; Fintech</span>
     <span class="hero-tag">🎟️ Eventos de marca</span>
   </div>
   <div class="social-row">
@@ -254,6 +261,7 @@
   👉 LOGOS: sube al repo (raíz, junto a index.html):
      logo-indgo.png · logo-herbal-essences.jpg · logo-geely.png
      logo-elena-melena.png · logo-medellin-vibes.jpg
+     Remitly Remitly azul.png · Changan.PNG · Logo BI.WEBP · Lili Pink.WEBP
   Cada logo es un enlace: al tocarlo lleva a los videos de esa marca (href="#...").
   Si un logo aún no existe, la tarjeta muestra el nombre de la marca.
 -->
@@ -262,11 +270,15 @@
   <h2>Marcas con las que he <em>trabajado</em></h2>
   <p>Toca una marca para ver su contenido. Cada colaboración tiene una estrategia detrás — hook, narrativa y CTA.</p>
   <div class="logos-grid">
-    <a class="logo-tile" href="#niche-moda" title="Ver videos de INDGO"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-indgo.png" alt="INDGO by Denim Art" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='INDGO by Denim Art'"><span class="logo-cta">Ver videos →</span></a>
-    <a class="logo-tile" href="#video-herbal" title="Ver videos de Herbal Essences"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-herbal-essences.jpg" alt="Herbal Essences" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Herbal Essences'"><span class="logo-cta">Ver videos →</span></a>
-    <a class="logo-tile" href="#niche-automotriz" title="Ver videos de Geely"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-geely.png" alt="Geely" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Geely'"><span class="logo-cta">Ver videos →</span></a>
-    <a class="logo-tile" href="#video-elena" title="Ver videos de Elena Melena"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-elena-melena.png" alt="Elena Melena" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Elena Melena'"><span class="logo-cta">Ver videos →</span></a>
-    <a class="logo-tile" href="#niche-hospedaje" title="Ver videos de Medellín Vibes Hostel"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-medellin-vibes.jpg" alt="Medellín Vibes Hostel" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Medellín Vibes Hostel'"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-remitly" title="Ver videos de Remitly"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Remitly%20Remitly%20azul.png" alt="Remitly" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-herbal" title="Ver videos de Herbal Essences"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-herbal-essences.jpg" alt="Herbal Essences" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-geely" title="Ver videos de Geely"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-geely.png" alt="Geely" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-changan" title="Ver videos de Changan"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Changan.PNG" alt="Changan" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-bi" title="Ver videos de Banco Industrial"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Logo%20BI.WEBP" alt="Banco Industrial" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-lili" title="Ver videos de Lili Pink"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Lili%20Pink.WEBP" alt="Lili Pink" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-indgo" title="Ver videos de INDGO by Denim Art"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-indgo.png" alt="INDGO by Denim Art" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-elena" title="Ver videos de Elena Melena"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-elena-melena.png" alt="Elena Melena" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
+    <a class="logo-tile" href="#video-medellin" title="Ver videos de Medellín Vibes Hostel"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-medellin-vibes.jpg" alt="Medellín Vibes Hostel" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"><span class="logo-cta">Ver videos →</span></a>
   </div>
 </div>
 
@@ -279,9 +291,10 @@
 
 <!-- Navegación rápida por nicho (saltan a cada sección) -->
 <nav class="niche-bar" aria-label="Ir a un nicho">
+  <a class="niche-pill" href="#niche-finanzas"><span class="niche-ico">💳</span> Finanzas &amp; Fintech</a>
+  <a class="niche-pill" href="#niche-automotriz"><span class="niche-ico">🚗</span> Automotriz</a>
   <a class="niche-pill" href="#niche-moda"><span class="niche-ico">👗</span> Moda</a>
   <a class="niche-pill" href="#niche-belleza"><span class="niche-ico">💄</span> Belleza y Cabello</a>
-  <a class="niche-pill" href="#niche-automotriz"><span class="niche-ico">🚗</span> Automotriz</a>
   <a class="niche-pill" href="#niche-hospedaje"><span class="niche-ico">🏨</span> Hospedaje</a>
   <a class="niche-pill" href="#niche-eventos"><span class="niche-ico">🎟️</span> Eventos de Marca</a>
   <a class="niche-pill" href="#niche-transiciones"><span class="niche-ico">🎞️</span> Transiciones</a>
@@ -296,17 +309,188 @@
        o, si no hay logo, <span class="video-logo as-text">Nombre</span>
 -->
 
-<!-- ===================== MODA · INDGO ===================== -->
+<!-- ===================== FINANZAS ===================== -->
+<section class="niche-section" id="niche-finanzas">
+  <div class="niche-head">
+    <span class="niche-head-ico">💳</span>
+    <h3>Finanzas <em>&amp; Fintech</em></h3>
+    <span class="niche-head-line"></span>
+    <span class="niche-count">4 videos</span>
+  </div>
+  <div class="video-grid">
+
+    <article class="video-card" id="video-remitly">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="jfuNxfUjlw0" role="button" tabindex="0" aria-label="Reproducir: Remitly Envío de dinero a Guatemala · 01" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Remitly Envío de dinero a Guatemala · 01" src="https://i.ytimg.com/vi/jfuNxfUjlw0/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jfuNxfUjlw0/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Remitly%20Remitly%20azul.png" alt="Remitly" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Envío de dinero a Guatemala · 01</h4>
+        <p>Primera pieza de la campaña de envío de dinero a Guatemala.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="jv0zKb3Vp8Q" role="button" tabindex="0" aria-label="Reproducir: Remitly Envío de dinero a Guatemala · 02" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Remitly Envío de dinero a Guatemala · 02" src="https://i.ytimg.com/vi/jv0zKb3Vp8Q/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/jv0zKb3Vp8Q/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Remitly%20Remitly%20azul.png" alt="Remitly" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Envío de dinero a Guatemala · 02</h4>
+        <p>Segunda pieza de la campaña de envío de dinero a Guatemala.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="Z0jTEQlJenM" role="button" tabindex="0" aria-label="Reproducir: Remitly Envío de dinero a Guatemala · 03" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Remitly Envío de dinero a Guatemala · 03" src="https://i.ytimg.com/vi/Z0jTEQlJenM/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/Z0jTEQlJenM/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Remitly%20Remitly%20azul.png" alt="Remitly" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Envío de dinero a Guatemala · 03</h4>
+        <p>Tercera pieza de la campaña de envío de dinero a Guatemala.</p>
+      </div>
+    </article>
+
+    <article class="video-card" id="video-bi">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="ZbrfdlQl3GU" role="button" tabindex="0" aria-label="Reproducir: Banco Industrial Fiesta de la Vivienda" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Banco Industrial Fiesta de la Vivienda" src="https://i.ytimg.com/vi/ZbrfdlQl3GU/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ZbrfdlQl3GU/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Logo%20BI.WEBP" alt="Banco Industrial" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Fiesta de la Vivienda</h4>
+        <p>Contenido para la Fiesta de la Vivienda de Banco Industrial.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== AUTOMOTRIZ ===================== -->
+<section class="niche-section" id="niche-automotriz">
+  <div class="niche-head">
+    <span class="niche-head-ico">🚗</span>
+    <h3>Automotriz</h3>
+    <span class="niche-head-line"></span>
+    <span class="niche-count">2 videos</span>
+  </div>
+  <div class="video-grid">
+
+    <article class="video-card" id="video-geely">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="L10tj7kYqdk" role="button" tabindex="0" aria-label="Reproducir: Geely Campaña Excel Fest" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Geely Campaña Excel Fest" src="https://i.ytimg.com/vi/L10tj7kYqdk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/L10tj7kYqdk/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-geely.png" alt="Geely" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Geely'"></span>
+        <h4>Campaña Excel Fest</h4>
+        <p>Cobertura del stand Geely en el Excel Fest — tecnología, interior y diseño del vehículo.</p>
+      </div>
+    </article>
+
+
+    <article class="video-card" id="video-changan">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="aJO0KajRg9w" role="button" tabindex="0" aria-label="Reproducir: Changan Lanzamiento de nuevos modelos" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Changan Lanzamiento de nuevos modelos" src="https://i.ytimg.com/vi/aJO0KajRg9w/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/aJO0KajRg9w/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Changan.PNG" alt="Changan" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Lanzamiento de nuevos modelos</h4>
+        <p>Anuncio de lanzamiento de los nuevos modelos de Changan.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===================== MODA ===================== -->
 <section class="niche-section" id="niche-moda">
   <div class="niche-head">
     <span class="niche-head-ico">👗</span>
     <h3>Moda</h3>
     <span class="niche-head-line"></span>
-    <span class="niche-count">4 videos · INDGO</span>
+    <span class="niche-count">7 videos</span>
   </div>
   <div class="video-grid">
 
+    <article class="video-card" id="video-lili">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="tNvwaLojTTw" role="button" tabindex="0" aria-label="Reproducir: Lili Pink Campaña UGC" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Lili Pink Campaña UGC" src="https://i.ytimg.com/vi/tNvwaLojTTw/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/tNvwaLojTTw/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Lili%20Pink.WEBP" alt="Lili Pink" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Campaña UGC</h4>
+        <p>Contenido UGC para Lili Pink.</p>
+      </div>
+    </article>
+
     <article class="video-card">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="T0qfezwnczo" role="button" tabindex="0" aria-label="Reproducir: Lili Pink Transiciones con objetos superpuestos" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Lili Pink Transiciones con objetos superpuestos" src="https://i.ytimg.com/vi/T0qfezwnczo/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/T0qfezwnczo/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Lili%20Pink.WEBP" alt="Lili Pink" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Transiciones con objetos superpuestos</h4>
+        <p>Edición creativa con transiciones y superposición de objetos.</p>
+      </div>
+    </article>
+
+    <article class="video-card">
+      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="video-facade" data-id="ejZVK27VuCE" role="button" tabindex="0" aria-label="Reproducir: Lili Pink Experiencia en tienda" onclick="playVideo(this)">
+            <img class="video-thumb" loading="lazy" alt="Lili Pink Experiencia en tienda" src="https://i.ytimg.com/vi/ejZVK27VuCE/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/ejZVK27VuCE/hqdefault.jpg'">
+            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </div>
+        </div>
+      <div class="phone-home"></div></div></div>
+      <div class="video-meta">
+        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/Lili%20Pink.WEBP" alt="Lili Pink" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent=this.alt"></span>
+        <h4>Experiencia en tienda</h4>
+        <p>Contenido grabado en tienda para Lili Pink.</p>
+      </div>
+    </article>
+
+    <article class="video-card" id="video-indgo">
       <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
         <div class="phone-screen">
           <div class="video-facade" data-id="CuP4L-hczB0" role="button" tabindex="0" aria-label="Reproducir: INDGO Campaña Mundial" onclick="playVideo(this)">
@@ -373,7 +557,7 @@
   </div>
 </section>
 
-<!-- ===================== BELLEZA Y CUIDADO DEL CABELLO ===================== -->
+<!-- ===================== BELLEZA ===================== -->
 <section class="niche-section" id="niche-belleza">
   <div class="niche-head">
     <span class="niche-head-ico">💄</span>
@@ -418,36 +602,7 @@
   </div>
 </section>
 
-<!-- ===================== AUTOMOTRIZ · GEELY ===================== -->
-<section class="niche-section" id="niche-automotriz">
-  <div class="niche-head">
-    <span class="niche-head-ico">🚗</span>
-    <h3>Automotriz</h3>
-    <span class="niche-head-line"></span>
-    <span class="niche-count">1 video · Geely</span>
-  </div>
-  <div class="video-grid">
-
-    <article class="video-card">
-      <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
-        <div class="phone-screen">
-          <div class="video-facade" data-id="L10tj7kYqdk" role="button" tabindex="0" aria-label="Reproducir: Geely Campaña Excel Fest" onclick="playVideo(this)">
-            <img class="video-thumb" loading="lazy" alt="Geely Campaña Excel Fest" src="https://i.ytimg.com/vi/L10tj7kYqdk/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/L10tj7kYqdk/hqdefault.jpg'">
-            <span class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
-          </div>
-        </div>
-      <div class="phone-home"></div></div></div>
-      <div class="video-meta">
-        <span class="video-logo"><img src="https://evyaguilar02-gt.github.io/evelynaguilar.com/logo-geely.png" alt="Geely" onerror="this.parentNode.classList.add('as-text');this.parentNode.textContent='Geely'"></span>
-        <h4>Campaña Excel Fest</h4>
-        <p>Cobertura del stand Geely en el Excel Fest — tecnología, interior y diseño del vehículo.</p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<!-- ===================== HOSPEDAJE · MEDELLÍN VIBES ===================== -->
+<!-- ===================== HOSPEDAJE ===================== -->
 <section class="niche-section" id="niche-hospedaje">
   <div class="niche-head">
     <span class="niche-head-ico">🏨</span>
@@ -457,7 +612,7 @@
   </div>
   <div class="video-grid">
 
-    <article class="video-card">
+    <article class="video-card" id="video-medellin">
       <div class="phone"><div class="phone-shell"><div class="phone-notch"></div>
         <div class="phone-screen">
           <div class="video-facade" data-id="g6zump0pTRw" role="button" tabindex="0" aria-label="Reproducir: Historia Medellín Vibes Hostel" onclick="playVideo(this)">
@@ -508,7 +663,7 @@
   </div>
 </section>
 
-<!-- ===================== EVENTOS DE MARCA ===================== -->
+<!-- ===================== EVENTOS ===================== -->
 <section class="niche-section" id="niche-eventos">
   <div class="niche-head">
     <span class="niche-head-ico">🎟️</span>
@@ -528,9 +683,9 @@
         </div>
       <div class="phone-home"></div></div></div>
       <div class="video-meta">
-        <span class="video-logo as-text">Lancôme</span>
+        <span class="video-logo as-text edit-badge">Muestra creativa</span>
         <h4>Evento Lancôme</h4>
-        <p>Cobertura de evento de marca — ambiente, producto y experiencia.</p>
+        <p>Muestra de edición y cobertura de evento — ambiente, producto y experiencia. No corresponde a una colaboración comercial.</p>
       </div>
     </article>
 
@@ -544,9 +699,9 @@
         </div>
       <div class="phone-home"></div></div></div>
       <div class="video-meta">
-        <span class="video-logo as-text">Michael Kors</span>
+        <span class="video-logo as-text edit-badge">Muestra creativa</span>
         <h4>Evento Michael Kors</h4>
-        <p>Cobertura de evento de marca con tono aspiracional y auténtico.</p>
+        <p>Muestra de edición y cobertura de evento con tono aspiracional. No corresponde a una colaboración comercial.</p>
       </div>
     </article>
 
@@ -569,8 +724,7 @@
   </div>
 </section>
 
-<!-- ===================== TRANSICIONES · EDICIÓN ===================== -->
-<!-- 👉 Cambia el título de la sección aquí (h3) y en el botón "Transiciones" de arriba. -->
+<!-- ===================== TRANSICIONES ===================== -->
 <section class="niche-section" id="niche-transiciones">
   <div class="niche-head">
     <span class="niche-head-ico">🎞️</span>
@@ -737,16 +891,21 @@
   /* Reproducir el video DENTRO del sitio (no abre YouTube) */
   function playVideo(el){
     var id = el.getAttribute("data-id");
-    if(!id){ return; }
+    if(!id || el.classList.contains("is-playing")){ return; }
     var iframe = document.createElement("iframe");
     iframe.setAttribute("src", "https://www.youtube.com/embed/" + id + "?autoplay=1&playsinline=1&rel=0&modestbranding=1");
-    iframe.setAttribute("title", "Video UGC");
+    iframe.setAttribute("title", el.getAttribute("aria-label") || "Video UGC");
+    iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
     iframe.setAttribute("frameborder", "0");
     iframe.setAttribute("allow", "autoplay; encrypted-media; picture-in-picture; fullscreen");
     iframe.setAttribute("allowfullscreen", "true");
     el.innerHTML = "";
     el.appendChild(iframe);
     el.classList.add("is-playing");
+    el.removeAttribute("role");
+    el.removeAttribute("tabindex");
+    el.removeAttribute("aria-label");
+    el.removeAttribute("onclick");
   }
 
   window.playVideo = playVideo;
@@ -756,7 +915,7 @@
     var facades = document.querySelectorAll(".video-facade");
     for(var k=0;k<facades.length;k++){
       facades[k].addEventListener("keydown", function(e){
-        if(e.key === "Enter" || e.key === " " || e.keyCode === 13 || e.keyCode === 32){
+        if(!this.classList.contains("is-playing") && (e.key === "Enter" || e.key === " " || e.keyCode === 13 || e.keyCode === 32)){
           e.preventDefault();
           playVideo(this);
         }
@@ -768,4 +927,3 @@
 
 </body>
 </html>
-
